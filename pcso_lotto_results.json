@@ -1,5 +1,68 @@
 [
   {
+    "game": "Super Lotto 6/49",
+    "date": "2026-12-17",
+    "combination": "03-15-45-37-07-13",
+    "jackpot": "25,164,381.93",
+    "winners": "0"
+  },
+  {
+    "game": "Lotto 6/42",
+    "date": "2026-12-17",
+    "combination": "26-11-03-16-12-06",
+    "jackpot": "49,633,178.10",
+    "winners": "0"
+  },
+  {
+    "game": "6D Lotto",
+    "date": "2026-12-17",
+    "combination": "9-8-1-4-1-5",
+    "jackpot": "150,000.00",
+    "winners": "0"
+  },
+  {
+    "game": "3D Lotto 9PM",
+    "date": "2026-12-17",
+    "combination": "3-9-4",
+    "jackpot": "4,500.00",
+    "winners": "171"
+  },
+  {
+    "game": "3D Lotto 5PM",
+    "date": "2026-12-17",
+    "combination": "0-3-8",
+    "jackpot": "4,500.00",
+    "winners": "180"
+  },
+  {
+    "game": "3D Lotto 2PM",
+    "date": "2026-12-17",
+    "combination": "8-1-0",
+    "jackpot": "4,500.00",
+    "winners": "478"
+  },
+  {
+    "game": "2D Lotto 9PM",
+    "date": "2026-12-17",
+    "combination": "13-18",
+    "jackpot": "4,000.00",
+    "winners": "561"
+  },
+  {
+    "game": "2D Lotto 5PM",
+    "date": "2026-12-17",
+    "combination": "18-14",
+    "jackpot": "4,000.00",
+    "winners": "71"
+  },
+  {
+    "game": "2D Lotto 2PM",
+    "date": "2026-12-17",
+    "combination": "01-10",
+    "jackpot": "4,000.00",
+    "winners": "496"
+  },
+  {
     "game": "Mega Lotto 6/45",
     "date": "2026-12-16",
     "combination": "40-43-19-39-12-24",
